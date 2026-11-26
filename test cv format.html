@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Matthew Minchello - Animator, Designer, and Video Editor">
+  <title>Matt Minchello | Resume</title>
+
+  <style>
+    :root {
+      --background: #1d1d1d;
+      --surface: #262a29;
+      --text: #e8e8df;
+      --muted: #a7aaa2;
+      --green: #54836f;
+      --pink: #e95f92;
+      --line: #414744;
+      --font-main: Arial, sans-serif;
+      --font-display: "Courier New", monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--background);
+      color: var(--text);
+      font-family: var(--font-main);
+      font-size: 15px;
+      line-height: 1.65;
+      padding: 50px 20px;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 55px 65px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      box-shadow: 0 15px 50px rgba(0,0,0,0.2);
+    }
+
+    /* HEADER */
+
+    header {
+      padding-bottom: 35px;
+      border-bottom: 2px solid var(--green);
+      margin-bottom: 45px;
+    }
+
+    .eyebrow {
+      color: var(--pink);
+      font-family: var(--font-display);
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    header h1 {
+      font-family: var(--font-display);
+      font-size: clamp(34px, 6vw, 48px);
+      line-height: 1.1;
+      color: var(--green);
+      letter-spacing: -2px;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 16px;
+      letter-spacing: 1px;
+    }
+
+    /* SECTION HEADINGS */
+
+    section {
+      margin-bottom: 45px;
+    }
+
+    section > h2 {
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: bold;
+      color: var(--pink);
+      letter-spacing: 1px;
+      margin-bottom: 25px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    /* EXPERIENCE */
+
+    .job {
+      position: relative;
+      padding-left: 22px;
+      margin-bottom: 32px;
+      border-left: 2px solid var(--green);
+    }
+
+    .job:last-child {
+      margin-bottom: 0;
+    }
+
+    .job h3 {
+      color: var(--text);
+      font-size: 19px;
+      font-weight: bold;
+      margin-bottom: 3px;
+    }
+
+    .job-meta {
+      color: var(--muted);
+      font-family: var(--font-display);
+      font-size: 12px;
+      margin-bottom: 13px;
+    }
+
+    .job-meta strong {
+      color: var(--green);
+      font-size: 13px;
+    }
+
+    .job ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .job li {
+      position: relative;
+      padding-left: 17px;
+      margin-bottom: 8px;
+      color: #c7c9c1;
+      font-size: 14px;
+    }
+
+    .job li::before {
+      content: "↳";
+      position: absolute;
+      left: 0;
+      color: var(--pink);
+    }
+
+    /* SKILLS */
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      list-style: none;
+    }
+
+    .skills-list li {
+      border: 1px solid var(--green);
+      color: var(--text);
+      padding: 7px 12px;
+      font-size: 13px;
+      border-radius: 3px;
+      background: rgba(84, 131, 111, 0.08);
+    }
+
+    /* EDUCATION */
+
+    .education-item h3 {
+      color: var(--text);
+      font-size: 17px;
+      margin-bottom: 4px;
+    }
+
+    .education-item p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding-top: 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      font-family: var(--font-display);
+      font-size: 12px;
+    }
+
+    footer a {
+      color: var(--pink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--pink);
+      padding-bottom: 3px;
+      transition: color 0.2s ease;
+    }
+
+    footer a:hover {
+      color: var(--green);
+      border-color: var(--green);
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 650px) {
+      body {
+        padding: 15px 10px;
+      }
+
+      .container {
+        padding: 30px 22px;
+      }
+
+      header {
+        margin-bottom: 35px;
+      }
+
+      header h1 {
+        font-size: 34px;
+      }
+
+      .job h3 {
+        font-size: 17px;
+      }
+
+      .job li {
+        font-size: 13px;
+      }
+
+      section {
+        margin-bottom: 35px;
+      }
+
+      footer {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    /* PRINT / PDF */
+
+    @media print {
+      body {
+        background: white;
+        color: #222;
+        padding: 0;
+      }
+
+      .container {
+        max-width: none;
+        border: none;
+        box-shadow: none;
+        background: white;
+        padding: 25px;
+      }
+
+      header h1,
+      .job-meta strong {
+        color: #315c49;
+      }
+
+      section > h2 {
+        color: #a13d66;
+      }
+
+      .job h3,
+      .education-item h3 {
+        color: #222;
+      }
+
+      .job li,
+      .education-item p {
+        color: #444;
+      }
+
+      .skills-list li {
+        color: #222;
+        border-color: #777;
+        background: white;
+      }
+
+      .job {
+        break-inside: avoid;
+      }
+
+      a {
+        color: #333;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <header>
+    <div class="eyebrow">Creative Portfolio / Resume</div>
+    <h1>Matt Minchello</h1>
+    <p>Animator &nbsp;|&nbsp; Designer &nbsp;|&nbsp; Video Editor</p>
+  </header>
+
+  <section class="experience">
+    <h2>01 / Professional Experience</h2>
+
+    <article class="job">
+      <h3>Manager / Senior Barista</h3>
+      <p class="job-meta">
+        <strong>Ten One Tea House</strong> &nbsp;|&nbsp; Sept 2025 – Present
+      </p>
+      <ul>
+        <li>Help oversee daily café operations in a fast-paced environment, balancing team coordination, customer service, and shifting priorities.</li>
+        <li>Train and support team members while maintaining clear communication and consistent service standards.</li>
+        <li>Assist with catering orders and special events, including preparation, setup, breakdown, and beverage service.</li>
+        <li>Coordinate inventory, restocking, and daily organization to keep operations running smoothly.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <h3>Video Editor & Animator</h3>
+      <p class="job-meta">
+        <strong>Citizen App</strong> &nbsp;|&nbsp; Oct 2023 – Present
+      </p>
+      <ul>
+        <li>Edit and produce narrative-driven video and animation, transforming real-world events and footage into compelling visual stories.</li>
+        <li>Develop short-form and long-form content for social platforms.</li>
+        <li>Collaborate with editorial and creative teams to shape stories from initial footage through final delivery.</li>
+        <li>Work across animation, video editing, and on-location footage, balancing storytelling, visual clarity, and production needs.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <h3>Senior Multimedia Designer</h3>
+      <p class="job-meta">
+        <strong>Elevance Health</strong> &nbsp;|&nbsp; June 2019 – June 2023
+      </p>
+      <ul>
+        <li>Conceptualized and produced educational animations, translating complex health and technology topics into engaging visual stories.</li>
+        <li>Led creative development and animation for national health campaigns, taking projects from initial concepts through final delivery.</li>
+        <li>Collaborated with teams across marketing, UX/UI, technology, and leadership to develop creative solutions and bring projects to life.</li>
+        <li>Adapted visual storytelling and design approaches to meet different audiences, platforms, and accessibility needs.</li>
+        <li>Mentored junior designers and led creative workshops, sharing animation techniques, production workflows, and creative direction.</li>
+      </ul>
+    </article>
+
+  </section>
+
+  <section class="skills">
+    <h2>02 / Skills & Expertise</h2>
+    <ul class="skills-list">
+      <li>2D Character Animation</li>
+      <li>Motion Design</li>
+      <li>Character Design</li>
+      <li>Visual Development</li>
+      <li>Video Editing</li>
+      <li>Post-Production</li>
+      <li>Adobe After Effects</li>
+      <li>Adobe Premiere Pro</li>
+      <li>Adobe Photoshop</li>
+      <li>Adobe Illustrator</li>
+      <li>3D Modeling & Animation</li>
+      <li>Blender</li>
+    </ul>
+  </section>
+
+  <section class="education">
+    <h2>03 / Education</h2>
+    <div class="education-item">
+      <h3>BFA in Film, Animation & Video</h3>
+      <p>Rhode Island School of Design</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>minchello.matt@gmail.com</p>
+    <a href="https://mellobug.github.io/portfolio.html" target="_blank" rel="noopener noreferrer">
+      VIEW PORTFOLIO ↗
+    </a>
+  </footer>
+
+</div>
+
+</body>
+</html>
